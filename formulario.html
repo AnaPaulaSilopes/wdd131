@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulário de avaliação de produtos. Compartilhe sua experiência e ajude outras pessoas.">
+    <meta name="author" content="Ana Paula Lopes">
+    <title>Avaliação de Produto | WDD131</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="estilos/formulario.css">
+    <script src="scripts/formulario.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Avaliação de Produto</h1>
+        <p>Sua opinião é importante!</p>
+    </header>
+
+    <main>
+        <form method="get" action="avaliacao.html">
+
+            <label for="produto">Nome do Produto</label>
+            <select id="produto" name="produto" required>
+                <option value="" disabled selected>Selecione um Produto...</option>
+            </select>
+
+            <fieldset>
+                <legend>Classificação Geral</legend>
+                <div class="rating">
+                    <label for="rating1">☆</label>
+                    <input type="radio" id="rating1" name="classificacao" value="1" required>
+
+                    <label for="rating2">☆☆</label>
+                    <input type="radio" id="rating2" name="classificacao" value="2">
+
+                    <label for="rating3">☆☆☆</label>
+                    <input type="radio" id="rating3" name="classificacao" value="3">
+
+                    <label for="rating4">☆☆☆☆</label>
+                    <input type="radio" id="rating4" name="classificacao" value="4">
+
+                    <label for="rating5">☆☆☆☆☆</label>
+                    <input type="radio" id="rating5" name="classificacao" value="5">
+                </div>
+            </fieldset>
+
+            <label for="data">Data de Instalação</label>
+            <input type="date" id="data" name="data" required>
+
+            <fieldset>
+                <legend>Recursos Úteis</legend>
+
+                <label for="facilidade">
+                    <input type="checkbox" id="facilidade" name="recursos" value="Facilidade de uso">
+                    Facilidade de uso
+                </label>
+
+                <label for="durabilidade">
+                    <input type="checkbox" id="durabilidade" name="recursos" value="Durabilidade">
+                    Durabilidade
+                </label>
+
+                <label for="desempenho">
+                    <input type="checkbox" id="desempenho" name="recursos" value="Desempenho">
+                    Desempenho
+                </label>
+
+                <label for="design">
+                    <input type="checkbox" id="design" name="recursos" value="Design">
+                    Design
+                </label>
+            </fieldset>
+
+            <label for="avaliacao">Avaliação Escrita (opcional)</label>
+            <textarea id="avaliacao" name="avaliacao" rows="5" placeholder="Conte-nos sua experiência..."></textarea>
+
+            <label for="usuario">Nome de Usuário (opcional)</label>
+            <input type="text" id="usuario" name="usuario" autocomplete="name">
+
+            <input type="submit" value="Enviar Avaliação">
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="currentyear"></span> | Ana Paula Lopes | Brasil</p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+</html>
